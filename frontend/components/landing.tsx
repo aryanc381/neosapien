@@ -43,9 +43,9 @@ export default function HeroImages() {
             </div>
             
         </div>
-        <div className="">
+        <div className="mt-[5vw]">
             <motion.div
-                className="relative w-[400px] h-[300px]"
+                className="relative w-[400px] h-[500px]"
                 variants={container}
                 initial="hidden"
                 animate="show"
@@ -53,11 +53,11 @@ export default function HeroImages() {
                 <motion.img
                     src="/silver.png"
                     variants={item}
-                    className="absolute left-0 z-40 w-[23vw] h-auto"
+                    className="absolute left-0 z-40 w-[25vw] h-auto"
                 />
-                <motion.img src="/gray.png" variants={item} className="absolute w-[23vw] h-auto left-[50px] z-30" />
-                <motion.img src="/black.png" variants={item} className="absolute w-[23vw] h-auto left-[100px] z-20" />
-                <motion.img src="/copper.png" variants={item} className="absolute w-[23vw] h-auto left-[140px] z-10" />
+                <motion.img src="/gray.png" variants={item} className="absolute w-[25vw] h-auto bottom-[1vw] left-[50px] z-30" />
+                <motion.img src="/black.png" variants={item} className="absolute w-[25vw] h-auto bottom-[2vw] left-[100px] z-20" />
+                <motion.img src="/copper.png" variants={item} className="absolute w-[25vw] h-auto bottom-[5vw] left-[140px] z-10" />
             </motion.div>
         </div>
 
